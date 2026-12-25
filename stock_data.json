@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-25T00:56:41Z",
-  "ethereum": 1560.0,
-  "eth_circulating_supply": 122332152.42829268,
-  "eth_total_supply": 122332152.42829268,
+  "timestamp": "2026-12-25T07:16:51Z",
+  "ethereum": 1574.64,
+  "eth_circulating_supply": 122335083.2830464,
+  "eth_total_supply": 122335083.2830464,
   "stock": {
     "symbol": "BMNR",
-    "price": "13.70000",
-    "change": "0.44999981",
-    "percent_change": "3.39622",
+    "price": "13.68",
+    "change": "0.43000000",
+    "percent_change": "3.24528",
     "previous_close": "13.25"
   }
 }
